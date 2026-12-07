@@ -1,6 +1,6 @@
 ### Hi, I’m Dan
 
-I’m a Research Engineer at Anthropic, working on AI interpretability.
+I’m a retired computational astrophysicist.
 
 Here are some of my coordinates online:
 
